@@ -1,0 +1,2 @@
+# MyMPSCStudyPoint
+ Student study point
